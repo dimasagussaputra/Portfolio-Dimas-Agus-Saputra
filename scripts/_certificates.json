@@ -1,0 +1,74 @@
+[
+  {
+    "id": "icitacee-2026",
+    "name": "Sertifikat ICITACEE 2026",
+    "image": "/images/certificates/1571324441_Sertifikat ICITACEE 2026.jpg",
+    "year": "2026",
+    "category": "Penelitian & Publisasi",
+    "description": "Paper terpublikasi \"Implementation of YOLOv8 for Real-Time Detection of Four Black Soldier Fly Maggot Growth Phases Using a Web-Based Application\""
+  },
+  {
+    "id": "ccna-intro",
+    "name": "CCNA Introduction to Network",
+    "image": "/images/certificates/ccna introduction to network.jpg",
+    "year": "2026",
+    "category": "Jaringan Komputer",
+    "description": "Sertifikat fundamental jaringan komputer"
+  },
+  {
+    "id": "ccna-srwe",
+    "name": "CCNA SRWE",
+    "image": "/images/certificates/ccna srwe.jpg",
+    "year": "2026",
+    "category": "Jaringan Komputer",
+    "description": "Sertifikat Switching & Routing Essentials"
+  },
+  {
+    "id": "google-cloud",
+    "name": "Google Cloud Cybersecurity Certificate",
+    "image": "/images/certificates/google-cloud-cybersecurity-certificate.png",
+    "year": "2023",
+    "category": "Siber Keamanan",
+    "description": "Sertifikat keamanan siber dari Google Cloud"
+  },
+  {
+    "id": "iot",
+    "name": "IoT",
+    "image": "/images/certificates/IoT.jpg",
+    "year": "2026",
+    "category": "Internet of Things",
+    "description": "Sertifikat Internet of Things"
+  },
+  {
+    "id": "it-essentials",
+    "name": "IT Essentials",
+    "image": "/images/certificates/IT Essentials.jpg",
+    "year": "2026",
+    "category": "Dasar-dasar IT",
+    "description": "Sertifikat dasar-dasar teknologi informasi"
+  },
+  {
+    "id": "toefl",
+    "name": "Peserta TOEFL Kamadiksi Undip",
+    "image": "/images/certificates/Peserta TOEFL Kamadiksi Undip.jpeg",
+    "year": "2023",
+    "category": "Bahasa Inggris",
+    "description": "Result TOEFL yang dikadiri Universitas Diponegoro"
+  },
+  {
+    "id": "digital-safety",
+    "name": "Sertifikat Digital Safety and Security Awareness",
+    "image": "/images/certificates/Sertifikat Digital Safety and Security Awareness.jpg",
+    "year": "2026",
+    "category": "Keamanan Digital",
+    "description": "Sertifikat keselamatan dan keamanan digital"
+  },
+  {
+    "id": "ichession-2023",
+    "name": "ICHESSION 2023",
+    "image": "/images/certificates/ichession 2023.jpg",
+    "year": "2023",
+    "category": "Kegiatan Mahasiswa",
+    "description": "Sertifikat apresiasi sebagai peserta ICHESSION 2023 Universitas Diponegoro."
+  }
+]

@@ -1,0 +1,11 @@
+import { readFileSync, writeFileSync } from 'node:fs';
+import vm from 'node:vm';
+const html = readFileSync('dist/index.html', 'utf8');
+const start = html.indexOf('certificates:[');
+const end = html.indexOf('],frameworks:[', start);
+const literal = html.slice(start + 'certificates:'.length, end + 1);
+const arr = vm.runInNewContext('(' + literal + ')');
+const text = JSON.stringify(arr, null, 2);
+writeFileSync('scripts/_certificates.json', text);
+console.log('extracted', arr.length, 'certificates');
+console.log(text.slice(0, 300));

@@ -1,0 +1,11 @@
+﻿import { chromium } from '@playwright/test';
+const browser = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
+const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
+await page.goto('http://127.0.0.1:5174', { waitUntil: 'domcontentloaded', timeout: 15000 });
+await page.waitForSelector('.hero-line', { timeout: 10000 });
+await page.waitForTimeout(300);
+await page.screenshot({ path: 'C:/Users/acer/AppData/Local/Temp/opencode/portfolio-review/reduced-before.png', clip: { x: 0, y: 180, width: 700, height: 220 } });
+await page.addStyleTag({ content: '.hero-line > span { backface-visibility: visible !important; }' });
+await page.waitForTimeout(200);
+await page.screenshot({ path: 'C:/Users/acer/AppData/Local/Temp/opencode/portfolio-review/reduced-after.png', clip: { x: 0, y: 180, width: 700, height: 220 } });
+await browser.close();

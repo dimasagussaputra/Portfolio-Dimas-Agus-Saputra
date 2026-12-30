@@ -1,0 +1,12 @@
+﻿import { chromium } from '@playwright/test';
+console.log('launching');
+const browser = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
+console.log('launched');
+const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+await page.goto('http://127.0.0.1:5174/projects/smart-maggot-monitoring-system', { waitUntil: 'domcontentloaded', timeout: 15000 });
+console.log('loaded');
+await page.waitForTimeout(1000);
+console.log(await page.title());
+await browser.close();
+console.log('done');
+process.exit(0);
