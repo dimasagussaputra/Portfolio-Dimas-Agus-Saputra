@@ -2,7 +2,7 @@
 
 Website portfolio pribadi **Dimas Agus Saputra** (Mahasiswa S1 Teknik Komputer Universitas Diponegoro) yang menampilkan profil, keahlian teknis, proyek pilihan, sertifikasi, dan pengalaman di bidang **IT Development** serta **IT Operations & Infrastructure**.
 
-Link deploy: 
+Link deploy: https://portfolio-dimasagussaputra.netlify.app
 
 ---
 
@@ -21,8 +21,7 @@ Link deploy:
 
 - **Frontend**: React, TypeScript, Vite, Tailwind CSS
 - **Animasi & Interaksi**: GSAP, Lenis Smooth Scroll, Lucide React Icons
-- **Backend / Database & Tools**: Python (FastAPI), Node.js, Laravel, MySQL, Supabase, Docker, Git & GitHub, Figma
-
+  
 ---
 
 ## 📬 Kontak
